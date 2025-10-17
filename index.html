@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PokéAPI - Busca de Pokémon</title>
+
+  <!-- <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>
+      <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSisS82So05lLjc1LIErvDcE4qA-82OXJjYcA&s"
+          alt="" width="40" height="40"></div> Buscar Pokémon
+    </h1>
+    <div class="search-box">
+      <input type="text" id="pokemon" placeholder="Digite o nome do Pokémon (ex: pikachu)" />
+      <button id="buscar">Buscar</button>
+    </div>
+    <div id="resultado" class="card hidden">
+      <div id="loading" class="hidden fade-in-animation">
+        <p class="loading">
+          Carregando...
+          <img src="https://media.tenor.com/fSsxftCb8w0AAAAi/pokeball.gif" alt="loading" />
+        </p>
+      </div>
+      <div id="card-content" class="hidden fade-in-animation">
+        <img id="pokemon-img" />
+        <h2 id="pokemon-name"></h2>
+        <p><strong>Tipo:</strong> <span id="pokemon-type"></span></p>
+        <p><strong>Peso:</strong> <span id="pokemon-weight"></span> kg</p>
+      </div>
+    </div>
+  </div>
+
+  <audio id="attackSound" preload="auto">
+    <source src="https://nu.vgmtreasurechest.com/soundtracks/pokemon-sfx-gen-2-attack-moves-gsc/mlvvpmrz/Amnesia.mp3"
+      type="audio/mp3">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
